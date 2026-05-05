@@ -1,0 +1,27 @@
+<html>
+<head>
+<title> login page</title>
+<style>
+body{
+
+color:blue;
+}
+</style>
+</head>
+<body>
+<form method="POST">
+ {% csrf_token %}
+ <label>Name:</label><br>
+    <input type="text" name="name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email"><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+{% if message %}
+<p style="color: green;">{{ message }}</p>
+{% endif %}
+
+</body>
+</html>
